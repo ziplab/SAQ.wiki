@@ -11,5 +11,5 @@
 
 | Model                | Top-1 Error | Top-5 Error |
 | -------------------- | ----------- | ----------- | 
-| [ResNet-18](xxxxxxx) | 70.7 | 89.8 |
-| [MobileNetV2](xxxxx) | 71.9 | 90.3 |
+| [ResNet-18](https://github.com/zhuang-group/SAQ/releases/download/v0.1.1/r18_w32a32.pth) | 70.7 | 89.8 |
+| [MobileNetV2](https://github.com/zhuang-group/SAQ/releases/download/v0.1.1/mbv2_w32a32.pth) | 71.9 | 90.3 |
